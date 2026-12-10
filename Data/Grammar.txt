@@ -1,0 +1,21 @@
+# Binary CNF productions: Parent -> LeftChild RightChild
+# This is a deliberately small illustrative grammar.
+S -> NP VP
+S -> Aux S
+S -> Verb NP
+S -> S PP
+S -> Verb PP
+S -> VP PP
+
+NP -> Det Noun
+NP -> Adj Noun
+NP -> Det NP
+NP -> ProperNoun Noun
+NP -> NP PP
+
+VP -> Verb NP
+VP -> S PP
+VP -> Verb PP
+VP -> VP PP
+
+PP -> Preposition NP

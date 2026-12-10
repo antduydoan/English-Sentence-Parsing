@@ -1,0 +1,25 @@
+# lemma|POS|features
+the|Det|article
+a|Det|article
+an|Det|article
+student|Noun|common singular
+students|Noun|common plural
+teacher|Noun|common singular
+book|Noun|common singular
+book|Verb|base form
+reads|Verb|third-person singular
+read|Verb|base form
+likes|Verb|third-person singular
+like|Verb|base form
+writes|Verb|third-person singular
+writes|Noun|plural noun (illustrative ambiguity)
+mary|ProperNoun|person name
+john|ProperNoun|person name
+intelligent|Adj|adjective
+comes|Verb|third-person singular
+come|Verb|base form
+joins|Verb|third-person singular
+join|Verb|base form
+my|Adj|adjective
+in|Preposition|preposition
+dreamworld|Noun|common singular

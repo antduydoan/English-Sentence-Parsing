@@ -1,0 +1,5 @@
+Accepted. Number of parse trees: 1
+
+Parse tree 1:
+S : run
+
